@@ -2,7 +2,7 @@
 // - Trang (HTML): lấy mạng trước, mất mạng thì dùng bản đã lưu.
 // - File tĩnh (/_next/static, ảnh, icon): dùng bản đã lưu trước cho nhanh.
 // - Trang quản trị và dữ liệu từ backend (khác tên miền) không lưu.
-const CACHE = "dvna-v2";
+const CACHE = "dvna-v3";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(["/"])).then(() => self.skipWaiting()));

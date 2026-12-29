@@ -42,6 +42,11 @@ export const metadata = {
     title: SITE.brand,
     statusBarStyle: "default",
   },
+  // Biểu tượng iPhone đặt ở đường dẫn chuẩn /apple-touch-icon.png (iOS tự tìm cả khi không đọc thẻ link)
+  icons: {
+    icon: "/icon.png",
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
 };
 
 export const viewport = {
