@@ -12,7 +12,7 @@ export default function manifest() {
     start_url: "/",
     scope: "/",
     display: "standalone",
-    background_color: "#fffaf0",
+    background_color: "#1e1b4b",
     theme_color: "#7c3aed",
     icons: [
       { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
