@@ -1,6 +1,7 @@
 import { Baloo_2, Be_Vietnam_Pro } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/data/site";
+import PwaRegister from "@/components/PwaRegister";
 
 // Font hỗ trợ tiếng Việt: Baloo 2 cho tiêu đề, Be Vietnam Pro cho nội dung
 const heading = Baloo_2({
@@ -35,12 +36,25 @@ export const metadata = {
     locale: "vi_VN",
     type: "website",
   },
+  // Thêm vào MH chính trên iPhone: mở toàn màn hình, tên app "DVNA"
+  appleWebApp: {
+    capable: true,
+    title: SITE.brand,
+    statusBarStyle: "default",
+  },
+};
+
+export const viewport = {
+  themeColor: "#7c3aed",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="vi" className={`${heading.variable} ${body.variable} antialiased`}>
-      <body className="min-h-screen font-sans">{children}</body>
+      <body className="min-h-screen font-sans">
+        {children}
+        <PwaRegister />
+      </body>
     </html>
   );
 }
